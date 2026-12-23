@@ -32,7 +32,7 @@ Everything lives on a small panel. Drag things off it onto any screen.
 <img src="docs/panel.png" alt="The control panel, with the cat's needs and its food, water, bed, yarn, brush and scratching post">
 </div>
 
-| | |
+| Try this | How |
 | --- | --- |
 | 🧶 **Throw the yarn** | Drag it and let go while moving. It bounces off the edges of your screens. |
 | 🐟 **Feed it** | Put the bowls on any monitor and it walks over. Click a bowl to refill it. |
@@ -46,7 +46,7 @@ A cushion, a cardboard box or a basket, with blankets, colours and panel styles 
 <div align="center">
 <img src="docs/beds.png" alt="Cats asleep on a cushion, in a cardboard box and in a basket">
 <br><br>
-<img src="docs/looks.png" width="410" alt="The Customise window, Looks page"> <img src="docs/layers.png" width="410" alt="The Customise window, Layers page">
+<img src="docs/looks.png" width="48%" alt="The Customise window, Looks page"> <img src="docs/layers.png" width="48%" alt="The Customise window, Layers page">
 </div>
 
 ## It stays out of your way

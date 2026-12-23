@@ -38,6 +38,7 @@ Everything lives on a small panel. Drag things off it onto any screen.
 | 🐟 **Feed it** | Put the bowls on any monitor and it walks over. Click a bowl to refill it. |
 | 💜 **Fuss over it** | Click to pet, hold and rub to scratch, or groom it with the brush. |
 | 🖱️ **Leave the mouse still** | It may come and bat at your pointer. |
+| 🐭 **Watch for the mouse** | Once an hour, one runs out of a hole for your cat to chase. |
 
 ## Make it yours
 
@@ -52,7 +53,7 @@ A cushion, a cardboard box or a basket, with blankets, colours and panel styles 
 ## It stays out of your way
 
 - **Goes behind your windows.** Choose what sits in front of your apps and what tucks behind them.
-- **Quiet.** It only makes a sound around things you do with it.
+- **Quiet.** It makes sounds around things you do with it, plus a soft mew at some peeks. You can turn sound off.
 - **Private.** Your cat is saved only on your PC. The app knows where your windows are, never what is in them.
 - **Up to date.** It checks here for a new version each time it starts, and keeps your cat. You can turn that off.
 
